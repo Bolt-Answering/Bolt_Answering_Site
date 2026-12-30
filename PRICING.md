@@ -1,7 +1,7 @@
 # Pricing — single source of truth
 
 The price **and the free-trial length** on this site **flow automatically** from
-the backend's single source (`kanonarmstrong/EZ-Answer` → `src/lib/plans.ts`,
+the backend's single source (`Bolt-Answering/EZ-Answer` → `src/lib/plans.ts`,
 exposed at `GET /api/public/pricing`). `pricing.js` fetches that feed on load and
 rewrites every price + trial mention in the page — the visible price, the fine
 print, the trial length (every `.js-td` hook: the CTAs and the chevron's "N-Day

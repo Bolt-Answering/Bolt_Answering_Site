@@ -47,7 +47,10 @@ shares (Blog2Social) go out at least 30 minutes after the post's own publish tim
 
 **Optional, instant rebuilds:** Settings → Bolt Blog → paste a GitHub fine-grained token for this
 repo only with "Contents: Read and write". Each publish then rebuilds the blog at once instead
-of at the next 5-minute check.
+of at the next 5-minute check. The token's resource owner must be the organization
+`Bolt-Answering`, and the plugin's repository setting `Bolt-Answering/Bolt_Answering_Site`: a
+fine-grained token reaches only the repositories of the one owner it names, so a token made
+before the 2026-12-29 move (owner `kanonarmstrong`) no longer works.
 
 ## Writing a post that does well in search and AI answers
 
