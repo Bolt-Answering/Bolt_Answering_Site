@@ -18,7 +18,7 @@ const BOLT_BLOG_OPT = 'bolt_blog_connector';
 
 function bolt_blog_settings() {
     $defaults = array(
-        'repo'     => 'kanonarmstrong/Bolt_Answering_Site',
+        'repo'     => 'Bolt-Answering/Bolt_Answering_Site',
         'token'    => '',
         'site_url' => 'https://www.boltanswering.com',
         'redirect' => '1',

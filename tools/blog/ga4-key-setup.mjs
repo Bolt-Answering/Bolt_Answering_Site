@@ -12,7 +12,7 @@ import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fetchReaders, parseKey } from './lib/top-posts.mjs';
 
-const DEFAULT_REPO = 'kanonarmstrong/Bolt_Answering_Site';
+const DEFAULT_REPO = 'Bolt-Answering/Bolt_Answering_Site';
 
 async function main(argv) {
   let file = '';

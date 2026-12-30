@@ -130,7 +130,7 @@
   // The deploy this page came from, e.g. bolt-site@20261012T185205Z. There is no build
   // step to stamp a commit on the page; GitHub Pages gives every file of a deploy the
   // same Last-Modified time, and each merge to main is one deploy (its commit:
-  // gh api repos/kanonarmstrong/Bolt_Answering_Site/pages/builds). Without that header
+  // gh api repos/Bolt-Answering/Bolt_Answering_Site/pages/builds). Without that header
   // the browser reports the current time instead: then it is 'unknown'.
   function release() {
     var t = Date.parse(document.lastModified);
